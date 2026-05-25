@@ -1,0 +1,113 @@
+body {
+    background: url('photo/fon.jpg');
+    background-size: cover;
+    margin: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.shapka {
+    background: rgba(206, 206, 206, 0.7);
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.navi {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.navi > li {
+    display: inline-block;
+}
+
+.knopka {
+    background-color: #2c6e2f;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.knopka:hover {
+    background-color: #e9b35f;
+    color: #1e3a2b;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.knopka:active {
+    background-color: #d49a3a;
+    transform: scale(0.98);
+}
+
+main {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.izobr4, .izobr5, .izobr6 {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+h2 + h3 {
+    color: #1e4a20;
+    margin-top: 5px;
+}
+
+h2, h3 {
+    margin: 15px 0 5px 0;
+}
+
+h3:first-of-type {
+    border-left: 4px solid #2c6e2f;
+    padding-left: 10px;
+}
+
+footer {
+    background: rgba(206, 206, 206, 0.7);
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.spisok64 {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.spisok64 li {
+    margin: 5px 0;
+}
+
+.spisok64 li:nth-child(odd) {
+    background: rgba(44, 110, 47, 0.2);
+    padding: 5px 15px;
+    border-radius: 25px;
+}
+
+.spisok64 li:nth-child(even) {
+    background: rgba(233, 179, 95, 0.2);
+    padding: 5px 15px;
+    border-radius: 25px;
+}
+
+.spisok64 li::before {
+    content: "✓ ";
+    color: #2c6e2f;
+    font-weight: bold;
+}
